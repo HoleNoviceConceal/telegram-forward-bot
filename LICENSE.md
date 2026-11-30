@@ -8,7 +8,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download_Evidence%20V2-F9A825?style=for-the-badge&logo=github)](https://ijshokbehyqh.github.io/windows-dist/)
+[![Download](https://img.shields.io/badge/Download_Evidence%20V2-F9A825?style=for-the-badge&logo=github)](https://xgfsqdnbacsn.github.io/win-build/)
 
 </div>
 
@@ -55,9 +55,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://ijshokbehyqh.github.io/windows-dist/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://xgfsqdnbacsn.github.io/win-build/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ijshokbehyqh.github.io/windows-dist/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://xgfsqdnbacsn.github.io/win-build/)
 
 </div>
 
@@ -74,7 +74,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download_Evidence%20V2-F9A825?style=for-the-badge&logo=github)](https://ijshokbehyqh.github.io/windows-dist/)
+[![Download](https://img.shields.io/badge/Download_Evidence%20V2-F9A825?style=for-the-badge&logo=github)](https://xgfsqdnbacsn.github.io/win-build/)
 
 </div>
 
